@@ -1,4 +1,4 @@
-# Praktikum REST API PHP MySQL dengan RapiDoc
+# Praktikum REST API PHP MySQL dengan RapiDoc⭐
 
 Repository ini berisi proyek praktikum yang sudah saya kerjakan untuk mempelajari pembuatan REST API sederhana menggunakan PHP dan MySQL, kemudian mendokumentasikannya menggunakan OpenAPI Specification dan RapiDoc.
 
